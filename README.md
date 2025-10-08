@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ecme - The Ultimate Next.js & TypeScript Web Template
 
 Ecme is a modern and responsive admin dashboard template built with Next.js and TypeScript. Designed to provide a highly customizable and easy-to-use platform for building admin interfaces, it includes a variety of reusable components, pre-designed pages, and dynamic features. 
@@ -22,3 +23,6 @@ Check out the [Live Demo](https://ecme-react.themenate.net/) to explore the temp
 ### Guide
 Please visit our [Online documentation](https://ecme-react.themenate.net/guide/documentation/introduction) for detailed guides, setup instructions, and customization options.
 
+=======
+# admin
+>>>>>>> 869d7f4246af698e0c6e72b5b7b1381be27959d4
