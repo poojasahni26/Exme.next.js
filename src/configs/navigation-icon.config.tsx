@@ -87,6 +87,7 @@ import {
     PiCircleHalfTiltDuotone,
     PiHouseLineDuotone,
 } from 'react-icons/pi'
+import { AiOutlineDashboard } from 'react-icons/ai'
 
 import type { JSX } from 'react'
 import { CreditCardIcon, ChartBarIcon, LockClosedIcon, UsersIcon, StarIcon, ReceiptPercentIcon} from '@heroicons/react/24/outline'
@@ -183,7 +184,7 @@ const navigationIcon: NavigationIcons = {
     forgotPassword: <PiLockKeyOpenDuotone />,
     resetPassword: <PiKeyholeDuotone />,
     otpVerification: <PiPasswordDuotone />,
-    // dashboard: <DashboardIcon />, // Removed: not exported
+    dashboard: <AiOutlineDashboard />,
     chartBar: <ChartBarIcon />,
     lockClosed: <LockClosedIcon />,
     users: <UsersIcon />,
