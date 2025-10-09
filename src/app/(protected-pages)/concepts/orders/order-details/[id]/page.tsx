@@ -2,7 +2,6 @@ import OrderDetailProducts from './_components/OrderDetailProducts'
 import OrderDetailPayment from './_components/OrderDetailPayment'
 import OrderDetailCustomer from './_components/OrderDetailCustomer'
 import OrderDetailsActivities from './_components/OrderDetailsActivities'
-import OrderDetailNote from './_components/OrderDetailNote'
 import NotFound from '@/components/shared/NotFound'
 import getOrderDetails from '@/server/actions/getOrderDetails'
 import isEmpty from 'lodash/isEmpty'
@@ -36,7 +35,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
             </div>
             <div className="lg:w-[320px] xl:w-[420px] gap-4 flex flex-col">
                 <OrderDetailCustomer customer={data.customer} />
-                <OrderDetailsNote note={data.note} />
+
             </div>
         </div>
     )

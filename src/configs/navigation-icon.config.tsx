@@ -22,10 +22,10 @@ import {
     PiLockKeyOpenDuotone,
     PiKeyDuotone,
     PiShoppingCartSimpleDuotone,
-    PiRocketDuotone,
-    PiChartBarDuotone,
-    PiMegaphoneDuotone,
-    PiSpeedometerDuotone,
+    //"@ts-expect-error" // import { PiRocketDuotone } from 'react-icons/pi'
+// "@ts-expect-error"  // import { PiChartBarDuotone } from 'react-icons/pi'
+// "@ts-expect-error"  // import { PiMegaphoneDuotone } from 'react-icons/pi'
+// "@ts-expect-error"  // import { PiSpeedometerDuotone } from 'react-icons/pi'
     PiLightbulbDuotone,
     PiKeyholeDuotone,
     PiChatCenteredDotsDuotone,

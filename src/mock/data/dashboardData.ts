@@ -1,6 +1,12 @@
 import { taskBugFix } from './projectsData'
 
 const currentDate = new Date()
+export type CustomerDemographicItem = {
+  id: string
+  name: string
+  coordinates: [number, number]
+  percentage: number
+}
 
 export const eCommerceData = {
     statisticData: {
