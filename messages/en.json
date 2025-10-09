@@ -5,7 +5,8 @@
             "ecommerce": "Ecommerce",
             "analytic": "Analytic",
             "project": "Project",
-            "marketing": "Marketing"
+            "marketing": "Marketing",
+            "userManagement": "User Management"
         },
         "concepts": "Concepts",
         "conceptsAi": {
