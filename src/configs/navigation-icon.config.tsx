@@ -22,10 +22,6 @@ import {
     PiLockKeyOpenDuotone,
     PiKeyDuotone,
     PiShoppingCartSimpleDuotone,
-    //"@ts-expect-error" // import { PiRocketDuotone } from 'react-icons/pi'
-// "@ts-expect-error"  // import { PiChartBarDuotone } from 'react-icons/pi'
-// "@ts-expect-error"  // import { PiMegaphoneDuotone } from 'react-icons/pi'
-// "@ts-expect-error"  // import { PiSpeedometerDuotone } from 'react-icons/pi'
     PiLightbulbDuotone,
     PiKeyholeDuotone,
     PiChatCenteredDotsDuotone,
@@ -95,7 +91,6 @@ import {
 import type { JSX } from 'react'
 import { CreditCardIcon, ChartBarIcon, LockClosedIcon, UsersIcon, StarIcon, ReceiptPercentIcon} from '@heroicons/react/24/outline'
 import BoxIcons from '@/app/(protected-pages)/ui-components/icons/_components/BoxIcons'
-// import { DashboardIcon } from '@heroicons/react/24/outline' // Removed: not exported
 
 export type NavigationIcons = Record<string, JSX.Element>
 
