@@ -9,6 +9,14 @@ const dashboardsRoute: Routes = {
             pageContainerType: 'contained',
         },
     },
+    '/dashboards/user-management': {
+        key: 'dashboard.userManagement',
+        authority: [ADMIN, USER],
+        meta: {
+            pageContainerType: 'contained',
+        },
+    },
+
     '/dashboards/vendorManagement': {
         key: 'dashboard.vendorManagement',
         authority: [ADMIN, USER],
