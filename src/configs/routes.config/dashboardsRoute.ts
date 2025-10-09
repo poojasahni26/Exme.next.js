@@ -2,14 +2,7 @@ import { ADMIN, USER } from '@/constants/roles.constant'
 import type { Routes } from '@/@types/routes'
 
 const dashboardsRoute: Routes = {
-    '/dashboards/authenticationAndAuthorization': {
-        key: 'dashboard.authenticationAndAuthorization',
-        authority: [ADMIN, USER],
-        meta: {
-            pageContainerType: 'contained',
-        },
-    },
-    '/dashboards/userManagement': {
+    '/dashboards/user-management': {
         key: 'dashboard.userManagement',
         authority: [ADMIN, USER],
         meta: {

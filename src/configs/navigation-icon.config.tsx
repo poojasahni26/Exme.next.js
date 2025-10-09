@@ -199,6 +199,8 @@ const navigationIcon: NavigationIcons = {
     sharedComponentDoc: <PiShareNetworkDuotone />,
     utilsDoc: <PiToolboxDuotone />,
     changeLog: <PiCodeDuotone />,
+    dashboardUser: <PiUsersDuotone />,
+
 }
 
 export default navigationIcon

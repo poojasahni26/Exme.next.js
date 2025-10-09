@@ -23,10 +23,10 @@ const dashboardsNavigationConfig: NavigationTree[] = [
         subMenu: [
             {
                 key: 'dashboard.userManagement',
-                path: `${DASHBOARDS_PREFIX_PATH}/userManagement`,
+                path: `${DASHBOARDS_PREFIX_PATH}/user-management`,
                 title: ' User management',
-                translateKey: 'User Management',
-                icon: 'dashboardecommerce',
+                translateKey: 'nav.dashboard.userManagement',
+                icon: 'dashboardUser',
                 type: NAV_ITEM_TYPE_ITEM,
                 authority: [ADMIN, USER],
                 subMenu: [],
