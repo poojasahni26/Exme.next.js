@@ -22,16 +22,6 @@ const dashboardsNavigationConfig: NavigationTree[] = [
         },
         subMenu: [
             {
-                key: 'dashboard.authenticationAndAuthorization',
-                path: `${DASHBOARDS_PREFIX_PATH}/authenticationAndAuthorization`,
-                title: ' Authentication and authorization',
-                translateKey: ' Authentication and authorization',
-                icon: 'dashboardeauthorization',
-                type: NAV_ITEM_TYPE_ITEM,
-                authority: [ADMIN, USER],
-                subMenu: [],
-            },
-            {
                 key: 'dashboard.userManagement',
                 path: `${DASHBOARDS_PREFIX_PATH}/userManagement`,
                 title: ' User management',
