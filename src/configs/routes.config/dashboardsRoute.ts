@@ -16,7 +16,6 @@ const dashboardsRoute: Routes = {
             pageContainerType: 'contained',
         },
     },
-
     '/dashboards/vendorManagement': {
         key: 'dashboard.vendorManagement',
         authority: [ADMIN, USER],
